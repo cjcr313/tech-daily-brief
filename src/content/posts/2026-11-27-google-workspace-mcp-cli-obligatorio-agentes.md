@@ -42,3 +42,10 @@ El addendum prohíbe el almacenamiento permanente de datos crudos de Workspace, 
 La lectura de fondo: Google está convirtiendo el acceso agéntico en un ciudadano de primera clase, pero con pasaporte, aduana y cámara de vigilancia. Si tu equipo construye agentes que tocan Workspace, el 1 de febrero de 2027 ya no es una fecha lejana: son dos meses de refactor para no quedar fuera del sistema.
 
 **Fuentes:** [Google Cloud Blog](https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise) · [Help Net Security](https://www.helpnetsecurity.com/2026/11/26/google-ai-agent-security-requirements/) · [Google Workspace Blog](https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace)
+
+### Update: 29 de noviembre de 2026 — La letra chica de los tiers: Standard gratis, Scaled de pago
+
+La documentación oficial de Workspace detalla la estructura de tarifas que acompañará a los MCP servers y al CLI: **dos tiers de uso estandarizados**, partiendo por Gmail, Drive y Calendar. El **tier Standard es gratis**, con límites de tasa publicados; el **tier Scaled** cobra por el uso que supere los cupos diarios gratuitos, con cobro desde el **1 de abril de 2027** (coincidente con la fecha de facturación de cuotas que ya cubrimos). Google estima que **más del 99% de los desarrolladores activos** opera dentro del Standard — pero los proyectos que no hagan nada pueden quedar throttleados a esas cuotas publicadas. Ambas vías incluyen confirmaciones de usuario y registro de auditoría por defecto. Traducción: para casi todos será gratis, pero conviene medir el consumo de tus agentes antes de abril.
+
+**Fuentes:** [Google Workspace Updates](https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html)
+

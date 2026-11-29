@@ -49,3 +49,12 @@ El *deep dive* de Palark sobre v1.38 confirma la fecha de release — **16 de di
 La conclusión operativa se mantiene: 1.38 es un release de acumulación silenciosa — el sneak peek avisó lo que rompe, el deep dive confirma lo que suma. Agenda tu ventana de upgrade con calma, pero léete la lista completa antes.
 
 **Fuentes:** [Kubernetes Blog](https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/) · [DevOpsChat](https://www.devopschat.co/articles/kubernetes-v138-sneak-peek) · [Palark](https://palark.com/blog/kubernetes-1-38-release-features/)
+
+### Update: 29 de noviembre de 2026 — Fecha de aterrizaje confirmada: 16 de diciembre
+
+A una semana del release, los análisis de preparación de upgrade fijan el aterrizaje de v1.38 para el **16 de diciembre de 2026**. Y ordenan la canasta de funciones: las tres más cerca de estable son **kuberc** (que ya vimos arriba), **Pod-level resources** — recursos especificados a nivel de pod, no solo de contenedor, clave para cargas AI que piden memoria grande compartida — y **DRA con dispositivos particionables**, que permite compartir GPUs y aceleradores entre workloads con asignación dinámica. De regalo alfa: la API **EvictionRequest**, para pedir desalojos de pods de forma explícita y controlada.
+
+Del lado de lo que rompe, el checklist suma dos ítems que el sneak peek no tenía: un **cambio de default en kubeadm** y el **reloj de remoción de IPVS en kube-proxy**, cuyo funeral formal el propio blog de Kubernetes ya programó (deprecación anunciada el 16 de noviembre, con timeline de deshabilitación y remoción en releases futuros). Si tu ventana de upgrade es diciembre o enero, el orden sigue siendo: migrar cgroup v2 primero, revisar los defaults de kubeadm después, y solo entonces entretenerse con las funciones nuevas. Como siempre con vistas de terceros: todo esto puede moverse antes del 16, así que trátalo como mapa, no como contrato.
+
+**Fuentes:** [Shattered.io](https://shattered.io/kubernetes-1-38-dec-16-three-features-near-stable-upgrade-readiness-nov-29/) · [Kubernetes Blog (IPVS)](https://kubernetes.io/blog/2026/11/16/ipvs-removal/) · [Linuxiac](https://linuxiac.com/kubernetes-1-38-set-to-improve-resource-management-and-pod-evictions/)
+
