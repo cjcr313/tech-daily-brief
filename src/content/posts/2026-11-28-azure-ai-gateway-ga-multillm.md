@@ -12,7 +12,7 @@ tags:
 description: "Azure AI Gateway ya es GA: gobernanza central para Foundry, OpenAI, Anthropic y Bedrock, federación MCP y precios claros que parten en enero de 2027. El detalle acá."
 ---
 
-![Ilustración editorial de un gateway central que enruta tráfico entre distintos proveedores de modelos de IA](../../assets/images/placeholder.jpg)
+![Ilustración editorial de un gateway central que enruta tráfico entre distintos proveedores de modelos de IA](../../assets/images/2026-11-28-azure-ai-gateway-ga-multillm.jpg)
 
 Microsoft pasó Azure AI Gateway a disponibilidad general, y no como un feature más de API Management: ahora es un servicio standalone con su propio roadmap enfocado solo en IA. La jugada responde a un problema que ya tiene toda empresa con más de un proveedor de modelos: cero visibilidad central de qué entra, qué sale y cuánto cuesta.
 

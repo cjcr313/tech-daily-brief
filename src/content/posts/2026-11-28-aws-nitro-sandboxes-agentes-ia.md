@@ -12,7 +12,7 @@ tags:
 description: "AWS Nitro Sandboxes aísla el código que generan los agentes IA en contenedores sellados dentro de una misma instancia EC2, con modo confidencial para assets encriptados."
 ---
 
-![Ilustración editorial de contenedores aislados dentro de una instancia que ejecuta código de agentes IA](../../assets/images/placeholder.jpg)
+![Ilustración editorial de contenedores aislados dentro de una instancia que ejecuta código de agentes IA](../../assets/images/2026-11-28-aws-nitro-sandboxes-agentes-ia.jpg)
 
 La pregunta que nadie quería hacer en voz alta ya era inevitable: si mi agente IA escribe código y lo ejecuta, ¿exactamente dónde corre eso y a qué puede acceder? AWS le puso nombre y apellido a su respuesta con Nitro Sandboxes, que extiende el aislamiento de hardware del hipervisor Nitro a workloads contenedorizados dentro de una misma instancia EC2.
 
