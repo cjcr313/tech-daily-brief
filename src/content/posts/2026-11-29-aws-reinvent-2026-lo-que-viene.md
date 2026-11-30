@@ -34,3 +34,9 @@ Mañana lunes 30 arranca **re:Invent 2026** en Las Vegas, y la cita anual de AWS
 Si no estás en Vegas, los keynotes se transmiten gratis desde el sitio del evento, con replay. Acá vamos a seguir los anuncios que importan para quien opera infraestructura de verdad.
 
 **Fuentes:** [AWS re:Invent 2026](https://aws.amazon.com/events/reinvent/) · [AWS Keynotes](https://aws.amazon.com/events/reinvent/sessions/keynotes/) · [COINOTAG](https://en.coinotag.com/amazon-aws-reinvent-las-vegas-sam-altman-keynote)
+
+### Update: 30 de noviembre de 2026 — abrió la fiesta, y el primer plato fue ofimática
+
+Confirmado: **re:Invent 2026 arrancó hoy** en Las Vegas — edición número 15, más de 60.000 asistentes y 2.200+ sesiones — y AWS no esperó al primer keynote para soltar noticias: estrenó **Quick Docs, Quick Sheets y Quick Slides**, una suite ofimática donde agentes de IA autónomos trabajan *dentro* de los archivos junto a las personas, apuntándole directo al territorio de Microsoft Office y Google Workspace (lo cubrimos en un artículo aparte). Sam Altman sigue confirmado en el keynote de Matt Garman — con OpenAI sosteniendo además un acuerdo de chips con AWS por cerca de 2 GW — y el resto de la semana promete: bases de datos agénticas, el bloque "context" de Swami y la habitual lluvia de GA's. Seguimos reportando desde acá.
+
+**Fuentes:** [The News (AFP)](https://www.thenews.com.pk/latest/1425786-amazons-aws-launches-ai-docs-sheets-and-slides-in-quick-to-rival-microsoft-google) · [TechTimes](https://www.techtimes.com/articles/331811/20261130/aws-reinvent-2026-starts-monday-sam-altman-joins-ceo-keynote-openai-holds-2-gw-aws-chip-deal.htm) · [AWS re:Invent 2026](https://aws.amazon.com/events/reinvent/)
