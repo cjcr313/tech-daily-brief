@@ -12,7 +12,7 @@ tags:
 description: "Hackers accedieron a funciones de Cloud One, la plataforma cloud que usa la Fuerza Aérea de EE.UU. para soportar a 750.000 militares. Qué se sabe (y qué no) del incidente."
 ---
 
-![Ilustración editorial de una plataforma cloud militar con una intrusión cruzando su perímetro](../../assets/images/placeholder.jpg)
+![Ilustración editorial de una plataforma cloud militar con una intrusión cruzando su perímetro](../../assets/images/2026-11-28-brecha-cloud-one-fuerza-aerea.jpg)
 
 Federal News Network reportó que intrusos accedieron a la plataforma Cloud One, el entorno de cómputo empresarial de la Fuerza Aérea estadounidense, y la preocupación es seria: la persona familiar con el incidente indica que los atacantes habrían llegado a funciones de la plataforma, incluyendo algunas que requieren acceso administrativo. Duración, autoría y vía de entrada: todo desconocido por ahora.
 
