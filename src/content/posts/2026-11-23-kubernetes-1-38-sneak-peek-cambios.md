@@ -58,3 +58,11 @@ Del lado de lo que rompe, el checklist suma dos ítems que el sneak peek no ten�
 
 **Fuentes:** [Shattered.io](https://shattered.io/kubernetes-1-38-dec-16-three-features-near-stable-upgrade-readiness-nov-29/) · [Kubernetes Blog (IPVS)](https://kubernetes.io/blog/2026/11/16/ipvs-removal/) · [Linuxiac](https://linuxiac.com/kubernetes-1-38-set-to-improve-resource-management-and-pod-evictions/)
 
+
+### Update: 1 de diciembre de 2026 — 16 de diciembre confirmado y 1.37.3 como baseline
+
+La fecha ya está en el calendario: **Kubernetes 1.38 está planificado para el miércoles 16 de diciembre de 2026**, lo que deja apenas dos semanas para preparar los clusters. Mientras tanto, el **1.37.3 (liberado el 25 de noviembre) es la versión más nueva que se puede correr en producción hoy**, y la línea de base contra la cual medir la actualización.
+
+Con la fecha encima, los cuatro cambios a revisar primero son los que ya avisamos más **dos que ganaron protagonismo**: las variables de kubectl y el campo name de kuberc, el cambio de driver de cgroups del kubelet, los recursos a nivel de pod y el soporte de swap. Y ojo con el calendario de la eliminación de kube-proxy IPVS: la ventana de migración hacia nftables es el ítem con fechas más duras de todo el release, así que si tu plataforma aún usa IPVS en producción, diciembre es el mes para revisar el plan.
+
+**Fuentes:** [Shattered.io](https://shattered.io/kubernetes-1-38-dec-16-four-changes-1-37-3-baseline-dec-1/) · [Platform Rocks](https://www.platform.rocks/en/blog/releases-kubernetes-1-37-3)
