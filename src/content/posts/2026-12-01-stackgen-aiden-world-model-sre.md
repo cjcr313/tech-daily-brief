@@ -1,7 +1,7 @@
 ---
 title: "StackGen largó Aiden World Model: contexto empresarial de verdad para agentes SRE"
 author: "Nauta Lab"
-pubDatetime: 2026-12-01T13:35:00Z
+pubDatetime: 2026-12-01T13:20:00Z
 slug: stackgen-aiden-world-model-sre
 featured: false
 draft: false

@@ -1,7 +1,7 @@
 ---
 title: "JetBrains sube precios otra vez: hasta 38% en 16 meses, con ventana para congelarlos tres años"
 author: "Nauta Lab"
-pubDatetime: 2026-12-01T13:45:00Z
+pubDatetime: 2026-12-01T13:22:00Z
 slug: jetbrains-precios-febrero-2027
 featured: false
 draft: false
