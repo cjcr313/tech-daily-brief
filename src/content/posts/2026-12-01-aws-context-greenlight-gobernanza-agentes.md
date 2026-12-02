@@ -42,4 +42,8 @@ Y el guiño geopolítico: la alianza con OpenAI se expandió — GPT-6 Cyber lle
 
 Para quien opera agentes, el mensaje del martes es incómodo de tan directo: la pregunta ya no es si el agente es suficientemente capaz, sino si la organización tiene el mapa, las reglas y la trazabilidad para dejarlo trabajar solo. AWS acaba de venderle el kit completo.
 
+### Update: 2 de diciembre, 2026
+
+El keynote de datos e IA de Swami Sivasubramanian (día 3 de re:Invent) profundizó Context con carne fresca: el grafo interno de Amazon ya supera los **9 millones de nodos** y un millón de dashboards y datasets, y según AWS ayuda a los agentes a encontrar el dashboard correcto un 40% más seguido. El caso de BBVA es más contundente: precisión de agentes evaluando riesgo de default en préstamos desde 54% antes de Context a 89% en tests tempranos y **hasta 97% tras correcciones** propagadas por el grafo. En preview sumaron ontologías propias y soporte de catálogos de Snowflake y Databricks, y confirmaron que **Context para código llega a comienzos de 2027**. Las novedades de bases de datos del mismo keynote — Aurora agent-ready con branching y replicación a Iceberg — las cubimos [acá](/posts/aws-aurora-agent-ready-branching/).
+
 **Fuentes:** [eWeek](https://www.eweek.com/news/aws-reinvent-2026-keynote-ai/) · [About Amazon — News Briefing día 2](https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates) · [AWS Context](https://www.aboutamazon.com/news/aws/aws-context-launches-free-context-graph-creation) · [AWS Greenlight](https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents) · [AWS y OpenAI](https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai)

@@ -59,4 +59,8 @@ La otra pieza del rompecabezas la aportó The Information: **Mark Chen, jefe de 
 
 Traducción de todo el ciclo: el rumor era exagerado, pero la preocupación que lo generó es real, está institucionalizada, y los dos labs más grandes ya tratan la cripto-IA como riesgo de seguridad nacional.
 
+### Update: 2 de diciembre, 2026
+
+El rumor encontró su contraparte formal — y son cosas distintas. Anthropic publicó cuatro papers en los que versiones no liberadas de Claude hallaron un método teórico para que un computador cuántico ataque **ML-KEM y ML-DSA**, los estándares post-cuánticos de NIST — no RSA-2048, protagonista de la especulación original. La empresa fue categórica: no hay consecuencias prácticas hoy (el ataque necesitaría más qubits que átomos en el universo observable), aunque admitió que el hallazgo bajó su confianza de largo plazo en la matemática de retículas. La agencia de ciberseguridad alemana, mientras tanto, sigue sin encontrar evidencia de que RSA-2048 haya sido roto. El análisis completo, en [nuestro post sobre el cifrado post-cuántico](/posts/anthropic-claude-debilidad-post-cuantico/).
+
 **Fuentes:** [The Decoder](https://the-decoder.com/openai-warns-an-ai-encryption-breakthrough-could-melt-the-internet-as-anthropics-models-find-a-theoretical-weakness/) · [Anthropic en X](https://x.com/AnthropicAI/status/2127538548119339339) · [CIRG](https://cirg.org/statements/1/) · [The Information](https://www.theinformation.com/newsletters/ai-agenda/openais-math-breakthroughs-rattle-cryptography-leaders) · [Cloudflare vía crypto.news](https://crypto.news/cloudflare-post-quantum-cryptography-remains-secure/)
