@@ -1,7 +1,7 @@
 ---
 title: "TrojanPony: 487 repos de GitHub esconden un stealer disfrazado de skills para Claude Code"
 author: "Nauta Lab"
-pubDatetime: 2026-12-02T13:35:00Z
+pubDatetime: 2026-12-02T13:20:00Z
 slug: trojanpony-skills-falsos-claude-code-github
 featured: false
 draft: false
