@@ -1,7 +1,7 @@
 ---
 title: "Anthropic confirma que su IA encontró una debilidad teórica en el cifrado post-cuántico (pero no es el apocalipsis)"
 author: "Nauta Lab"
-pubDatetime: 2026-12-02T21:30:00Z
+pubDatetime: 2026-12-02T21:25:00Z
 slug: anthropic-claude-debilidad-post-cuantico
 featured: false
 draft: false

@@ -1,7 +1,7 @@
 ---
 title: "Nvidia y Cerebras dejan de pelear y comparten rack: inferencia disgregada con GPUs para el prompt y wafer-scale para los tokens"
 author: "Nauta Lab"
-pubDatetime: 2026-12-02T21:45:00Z
+pubDatetime: 2026-12-02T21:25:00Z
 slug: nvidia-cerebras-inferencia-disagregada
 featured: false
 draft: false
