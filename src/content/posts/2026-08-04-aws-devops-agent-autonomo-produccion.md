@@ -50,3 +50,7 @@ Lo nuevo concreto del día:
 La convergencia sigue: monitoreo, CI/CD y SRE en un solo agente con acceso a todo. La pregunta de siempre es de gobernanza — cuánto poder operativo le das a algo que aprende tu entorno y actúa a las 2 AM sin supervisión.
 
 **Fuente del update:** [AWS DevOps Agent](https://aws.amazon.com/devops-agent/)
+
+### Update: 3 de diciembre de 2026
+
+El agente creció tanto que cambió de nombre: en re:Invent 2026, AWS lo relanzó como **AWS Ops Agent**, en disponibilidad general, con alcance ampliado a operaciones completas (networking incluido) y estrenando **Agent Space Constellations**, que conecta los Agent Spaces de distintos equipos en una sola constelación coordinada. La cobertura completa va en el post de hoy.
