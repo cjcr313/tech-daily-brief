@@ -36,4 +36,12 @@ Nada de pánico, pero tampoco letargo:
 
 La migración completa a post-cuántico se medirá en años, igual que TLS 1.3. La diferencia es que ahora el cronómetro lo están mirando los bancos centrales — y el Parlamento británico ya preguntó primero.
 
-**Fuentes:** [OpenAI](https://openai.com/index/joint-statement-post-quantum-cryptography/) · [The Guardian](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption) · [CISA](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
+### Update: 5 de diciembre de 2026 — Anthropic y OpenAI confirman hallazgos separados y adelantan su migración a 2027
+
+Hoy **Anthropic y OpenAI publicaron una declaración conjunta** que aclara el origen real del alerta emitido esta semana por la NSA y CISA. Según ambos laboratorios, mientras probaban modelos aún no liberados en los últimos meses, investigadores de **ambas compañías encontraron por separado debilidades en parte de la criptografía actual que protege internet** — fallas matemáticas que siempre existieron en esos esquemas.
+
+Dos precisiones críticas de la declaración conjunta:
+- Los hallazgos **no están relacionados con los papers recientes de Anthropic sobre criptografía de retículas (*lattices*)** ni afectan a los **estándares post-cuánticos de NIST**, que operan bajo principios matemáticos distintos y tampoco representan una amenaza pública inmediata.
+- Ambos laboratorios reportaron los descubrimientos en privado al gobierno estadounidense (lo que detonó el aviso del 2 de diciembre) y **adelantaron su propia migración interna hacia criptografía post-cuántica para la primera mitad de 2027**, con sus sistemas críticos migrando antes. Además, restringieron el acceso a los métodos descubiertos, endurecieron la seguridad sobre sus modelos más capaces y reforzaron salvaguardas para evitar que modelos comerciales o internos ayuden a desarrollar ataques contra la criptografía desplegada hoy.
+
+**Fuentes:** [OpenAI PQC](https://openai.com/index/joint-statement-post-quantum-cryptography/) · [Anthropic Joint Statement](https://www.anthropic.com/news/joint-statement-cryptography) · [OpenAI Joint Statement](https://openai.com/index/joint-statement-recent-advances-cryptography/) · [The Guardian](https://www.theguardian.com/technology/2026/dec/03/microsoft-google-apple-anthropic-open-ai-joint-statement-urge-to-switch-to-advanced-encryption) · [CISA](https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities)
