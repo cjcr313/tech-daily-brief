@@ -49,3 +49,20 @@ Los detalles nuevos que aporta el reporte:
 Es decir: el borrador que esperábamos para noviembre está a punto de aterrizar. Si la designación se concreta, arranca el reloj de los seis meses para cumplir — y con re:Invent en plena marcha esta semana, el timing no podría ser más incómodo para AWS.
 
 **Fuentes:** [Reuters](https://www.reuters.com/legal/litigation/amazon-microsoft-cloud-units-fall-under-new-onerous-big-tech-gatekeeper-rules-2026-11-30/) · [Reuters vía KFGO](https://kfgo.com/2026/11/30/amazon-microsoft-cloud-units-to-fall-under-new-onerous-big-tech-gatekeeper-rules-sources-say/)
+
+### Update: 8 de diciembre de 2026
+
+Se concretó. La Comisión Europea designó formalmente este martes a **AWS (Amazon) y Azure (Microsoft) como los primeros "gatekeepers" cloud bajo la Digital Markets Act (DMA)**, confirmando los hallazgos preliminares de junio. Es la primera vez que la DMA se aplica a servicios de infraestructura cloud y no solo a plataformas de consumo.
+
+Lo que implica en concreto:
+
+- **Seis meses para cumplir**: Amazon y Microsoft tienen hasta **junio de 2027** para alinear AWS y Azure con las obligaciones de la DMA.
+- **Obligaciones que apuntan al lock-in**: según Reuters, las reglas tocarán el **acceso y la portabilidad de datos**, los **silos de datos** y los límites a la autopreferencia.
+- **Amazon apelará**: la compañía ya anunció que recurrirá la decisión, insistiendo en que hay competencia sana en Europa. Microsoft, por ahora, más cauto.
+
+El argumento de la Comisión es directo: AWS y Azure son los mayores proveedores cloud de la UE, llevan casi **dos décadas** de posición dominante y sus features propietarias —reforzadas por las inversiones en IA— generan una dependencia que hace difícil migrar a proveedores alternativos.
+
+Traducido a la pega diaria: la nube europea se empuja hacia más interoperabilidad y menos amarre. Para los equipos de infra que viven el multi-cloud, la promesa de portabilidad real deja de ser teoría regulatoria y se convierte en fecha límite.
+
+**Fuentes:** [Comisión Europea (DMA)](https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en) · [Reuters](https://www.reuters.com/world/amazon-microsoft-ordered-comply-with-eus-big-tech-gatekeeper-rules-2026-12-08/) · [The Next Web](https://thenextweb.com/news/eu-aws-azure-first-cloud-gatekeepers-dma)
+
