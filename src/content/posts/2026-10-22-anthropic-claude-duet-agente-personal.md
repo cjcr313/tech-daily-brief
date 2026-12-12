@@ -36,3 +36,11 @@ Anthropic llega tarde a esta fiesta, pero con una differentiated clara: mientras
 La lectura rápida: 2026 cerró la discusión de *si* vamos a tener agentes personales corriendo en background. Ahora la pregunta es cuál agarra el trabajo serio — y Anthropic está apostando a que la respuesta es el que pide permiso antes de actuar.
 
 Fuentes: CNBC, Anthropic (claude.com), PCMag, Business Insider.
+
+### Update: 2026-12-11
+
+**Claude Duet dejó la preview y entró en disponibilidad general.** Desde el 11 de diciembre está disponible en **más de 150 países** para suscriptores de Pro, Max, Ultra y Team, **sin lista de espera**. Anthropic programó la **activación por defecto para el 17 de diciembre**.
+
+Lo que se mantiene igual: llega como **app separada** (no integrada dentro de Claude), y ahí hay algo de ruido — hay usuarios que preferían tenerlo todo en un solo lugar. Pero el cambio de fondo es claro: lo que en octubre era un experimento con waitlist ahora es un producto global, justo cuando la pelea con Muse (Meta) y Dots (OpenAI) se pone seria.
+
+**Fuentes:** [TechRadar](https://www.techradar.com/ai-platforms-assistants/anthropic-finally-ends-the-wait-list-for-its-proactive-claude-duet-ai-agent-but-some-users-arent-happy-it-comes-as-a-separate-app) · [The Rundown AI](https://www.therundown.ai/news/claude-duet-global-rollout) · [9to5Mac](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/)
