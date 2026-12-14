@@ -34,4 +34,8 @@ El efecto dominó fue brutal y se vio en los status pages de medio ecosistema:
 
 La aerolínea india **IndiGo** confirmó fallas intermitentes en sus sistemas. Y el timing fue pésimo: la caída arrancó a las 12:30 PM hora de la costa este de EE.UU. y se comió el arranque del lunes en Asia-Pacífico. Otro recordatorio de que la concentración en un solo proveedor de storage es un punto único de falla gigante.
 
+### Update: 2026-12-14
+
+Ya entrado el lunes 14, el saldo siguió escalando en cifras: medios como Digital Trends reportan que la caída alcanzó **seis continentes** y provocó la **cancelación o reprogramación de más de 250 vuelos** por las disrupciones en sistemas de aerolíneas y reservas. Microsoft reiteró que **no fue un ciberataque** —consistente con la causa de software en el agente de storage ya reportada—, pero el dato de vuelos deja en claro cuánto de la operación real (no solo la nube) dependía de Azure Storage.
+
 **Fuentes:** [Vonng — Microsoft Azure Global Outage](https://blog.vonng.com/en/cloud/azure-failure/) · [FourWeekMBA — Azure outage passes 9 hours](https://fourweekmba.com/ai-azure-outage-passes-9-hours-longer-than-googles-2025-crash/) · [Azure Status](https://azure.status.microsoft/en-us/status)
