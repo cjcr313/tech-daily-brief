@@ -43,4 +43,10 @@ La recomendación no admite matices: **parchear de inmediato** las tres CVEs y, 
 
 Palo Alto Networks y Qualys coinciden en el trío de acciones: **parchear, reiniciar y cazar** indicadores de compromiso en los servidores expuestos.
 
-**Fuentes:** [Unit 42 (Palo Alto Networks)](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/) · [Tenable](https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/)
+### Update: 15 de diciembre de 2026
+
+La explotación de NemesIIS escaló a una ola de ataques asistidos por IA contra el sector público de EE.UU. Según datos revisados por **Reuters**, la **NASA**, el **Departamento de Energía** y la **Oficina de Patentes** —junto con cerca de **80 agencias federales, estatales y locales**— fueron blanco de esta nueva camada de ataques tras la divulgación de la falla.
+
+Lo que cambió no fue la técnica, sino la **velocidad y la escala**: la combinación de IA para automatizar la explotación con la enorme cantidad de sistemas IIS expuestos convierte una sola CVE en una campaña masiva en cuestión de horas. El volumen de servidores ASP.NET sin parchear fue el multiplicador clave del daño.
+
+**Fuentes:** [Unit 42 (Palo Alto Networks)](https://unit42.paloaltonetworks.com/nemesiis-cve-2026-142748/) · [Tenable](https://www.tenable.com/blog/cve-2026-142748-nemesiis-faq-remote-code-execution-in-microsoft-iis-asp-net-framework) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/) · [Reuters](https://www.reuters.com/legal/government/us-space-energy-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-2026-12-14/) · [Forbes](https://www.forbes.com/sites/saradorn/2026/12/14/ai-assisted-hacks-hit-nasa-energy-department-and-nearly-80-other-government-agencies-report-says/)

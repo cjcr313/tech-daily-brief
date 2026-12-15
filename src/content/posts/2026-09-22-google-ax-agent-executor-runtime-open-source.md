@@ -43,3 +43,13 @@ Todo se declara con YAML: un `Workspace` (repo git + branch + toolchain) y un `T
 La v0.3.0 recién salida partió el runtime en **tres servicios** y movió el estado de las tareas a **Redis Streams**. Eso sí, es material en preview: el propio README avisa que vienen cambios de API y que los PRs externos están en pausa mientras estabilizan el motor.
 
 El punto de fondo es la dinámica de hyperscaler: Google libera el runtime y compite por los workloads de agentes, mientras AWS (con Strands Harness) y Cloudflare (con su ADLC) empujan sus propios discos en la misma carrera por ser la capa de ejecución de los agentes. El "cómo corres agentes en producción" dejó de ser un detalle de implementación y pasó a ser la pelea del año.
+
+### Update: 15 de diciembre de 2026
+
+Google mostró el 10 de diciembre la **versión 0.4 de AX**, con una novedad concreta: **copiar una tarea de un agente a otro clúster**. El flujo permite que una configuración creada en un laptop con un clúster local de Kubernetes se reutilice en un clúster compartido (la demo corrió en GKE) sin rearmarla a mano.
+
+AX copia tres piezas: el **job** a ejecutar, los **archivos y herramientas** con los que parte, y las **reglas** de qué servicios puede alcanzar. Ojo: **no copia los Secret de Kubernetes** ni el estado de la sesión — la corrida arranca de cero en el destino y el equipo receptor sigue teniendo que entregar credenciales y verificar el resultado por su cuenta.
+
+Sigue siendo **developer preview** (con una API sin autenticación, así que nada de exponerla fuera de un lab), pero el mensaje para los equipos de plataforma es claro: una sola configuración, reproducible en cualquier clúster con Agent Substrate instalado.
+
+**Fuentes:** [eWeek](https://www.eweek.com/news/google-ax-ai-agents-kubernetes/) · [DEV Community](https://dev.to/keng_qi_c56f8950968a7de78/google-ax-shows-how-to-move-coding-agents-from-laptop-to-kubernetes-1ilp)
