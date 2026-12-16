@@ -43,4 +43,18 @@ La firma **Aikido Security** rastreó el incidente del CI a dos cuentas bot de G
 
 Para los equipos que corren infraestructura como código, la lección es incómoda: cuando tu state y tus pipelines viven en la nube de un tercero, un incidente de ese tercero te deja la operación en pausa.
 
-**Fuentes:** [HashiCorp Status](https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W) · [Help Net Security](https://www.helpnetsecurity.com/2026/12/10/hashicorp-hcp-terraform-breach-service-suspended/) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/) · [Aikido](https://www.aikido.dev/blog/hcp-terraform-unauthorized-access)
+### Update: 16 de diciembre
+
+**HCP Terraform volvió a estar online** después de casi seis días caído. HashiCorp anunció la restauración este martes a las 05:33 UTC en su boletín de seguridad: "hemos restaurado por completo el servicio y los clientes pueden retomar sus operaciones".
+
+Lo importante para los afectados:
+
+- **Auto-apply quedó apagado** en todos los runs y workspaces: cada equipo tiene que entrar y volver a encenderlo cuando esté listo, para retomar a su ritmo.
+- **Retención de logs de auditoría extendida**: los planes Standard y Premium ahora ven logs hasta el **26 de noviembre** (la ventana extendida termina el 28 de diciembre, cuando vuelve a 14 días).
+- HashiCorp dice haber **rotado todas las credenciales cloud** del entorno HCP Terraform, las de servicios internos, las de control de fuentes y las claves criptográficas internas. Además **eliminó todos los bots** de su organización de GitHub.
+
+Sobre las claves de firma, la conclusión oficial: la investigación **no encontró evidencia de que las claves de firma hayan sido comprometidas o extraídas**, y la revisión del signing entre el 4 y el 12 de diciembre no halló firmas no autorizadas.
+
+La crisis de comunicación, eso sí, dejó heridas: el cofundador **Mitchell Hashimoto** calificó de "absolutamente horrible" la falta de updates, y al menos un cliente, **Ataccama**, dice que se va: "perdimos la confianza en HashiCorp".
+
+**Fuentes:** [The Next Web](https://thenextweb.com/news/hcp-terraform-restored-hashicorp-breach-github-bots) · [HashiCorp Status](https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/)

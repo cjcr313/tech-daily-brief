@@ -44,4 +44,16 @@ Como alpha llegan cosas interesantes: la **EvictionRequest API**, contenedores d
 
 Si estás en **GKE**, la Rapid channel suele tenerla en una semana. **EKS** tarda unas 5 a 6 semanas. **AKS** la lista recién para febrero de 2027. Revisa las release notes finales el 16 antes de mover nada.
 
-**Fuentes:** [Kubernetes v1.38 release schedule](https://github.com/kubernetes/sig-release/tree/master/releases/release-1.38) · [CHANGELOG-1.38](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.38.md) · [Oreon — Kubernetes 1.38: what's new](https://www.oreonit.com/kubernetes-1-38-whats-new/)
+### Update: 16 de diciembre
+
+Confirmado: **Kubernetes 1.38 ya es GA**. El release oficial salió hoy con el nombre **"The Lotus of the Heart"** (Hridaya Kamalam), inspirado en los kolam del sur de la India. Los números finales: **69 mejoras en total — 12 a estable, 28 a beta y 29 a alpha**.
+
+Lo que el anuncio destaca como las gradas a **estable** más importantes coincide con lo que veníamos siguiendo:
+
+- **Pod-level resources + redimensionado in-place a nivel de pod** (KEP-2837 y KEP-5419), activados por defecto en nodos Linux.
+- **DRA con dispositivos particionables** (KEP-4815): el gate "DRAPartitionableDevices" queda bloqueado en on, clave para particionar GPUs tipo MIG.
+- **WebSockets** en kubectl (KEP-4006): los gates de API server y kubelet ya no se pueden desactivar.
+
+También pasa a beta el **scheduling consciente de carga** (workload-aware scheduling). Ojo con el cambio de comportamiento de **swap** con pod-level resources si tus nodos usan "LimitedSwap", antes de actualizar.
+
+**Fuentes:** [Kubernetes v1.38 release](https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/) · [Kubernetes v1.38 release schedule](https://github.com/kubernetes/sig-release/tree/master/releases/release-1.38) · [CHANGELOG-1.38](https://github.com/kubernetes/kubernetes/blob/master/CHANGELOG/CHANGELOG-1.38.md)
