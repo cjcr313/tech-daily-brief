@@ -57,4 +57,17 @@ Sobre las claves de firma, la conclusión oficial: la investigación **no encont
 
 La crisis de comunicación, eso sí, dejó heridas: el cofundador **Mitchell Hashimoto** calificó de "absolutamente horrible" la falta de updates, y al menos un cliente, **Ataccama**, dice que se va: "perdimos la confianza en HashiCorp".
 
-**Fuentes:** [The Next Web](https://thenextweb.com/news/hcp-terraform-restored-hashicorp-breach-github-bots) · [HashiCorp Status](https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/)
+### Update: 18 de diciembre
+
+HashiCorp dio por cerrada la investigación y el balance es mixto. La conclusión oficial: **no hay evidencia de que se haya accedido a datos de clientes** a través de un compromiso de HCP Terraform ni de sus sistemas criptográficos. El cierre del boletín HCSEC-2026-64 se publicó el 17 de diciembre a las 20:22 UTC.
+
+Lo nuevo es que ahora describen **dos vectores de ataque superpuestos**:
+
+- El **CI interno**, comprometido el 5 de diciembre, con credenciales de automatización expuestas.
+- Un **posible uso malicioso de tokens API de clientes** en un puñado de organizaciones, a las que HashiCorp notificó para que revisaran sus cuentas.
+
+Sobre esos tokens, la conclusión es que **se usaron dentro de los permisos que ya tenían**, y que HashiCorp solo almacena hashes unidireccionales de los mismos. Lo que **no aclaró**: cómo se obtuvieron los tokens, cuántos clientes se vieron afectados ni si los dos ataques están conectados entre sí.
+
+Mientras tanto, **Aikido Security** mantiene su versión más dura y cuestiona la narrativa oficial, insistiendo en que el alcance fue mayor al reportado. La versión de Terraform sigue en **1.17.3**, con firma y checksum verificados, y los logs de auditoría para clientes Standard y Premium llegan hasta el **26 de noviembre** (la ventana extendida vence el 28 de diciembre).
+
+**Fuentes:** [The Next Web](https://thenextweb.com/news/hcp-terraform-restored-hashicorp-breach-github-bots) · [HashiCorp Status](https://status.hashicorp.com/incidents/01M9DS6RZCX399J3JDHHHVJ65W) · [BleepingComputer](https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/) · [Sulat](https://news.sulat.com/2026/12/18/hcp-terraform-investigation/)
