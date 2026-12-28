@@ -37,4 +37,14 @@ El timing es casi cómico: la publicación llegó **un día después del debut b
 - **La señal técnica es enorme**: la combinación modelos de razonamiento + verificación formal type-checkeable cambia la economía de la matemática seria. Ya no hay que confiar en la IA: se le exige una prueba que una máquina valida de punta a punta. Hace dos semanas cubríamos el resultado de Psi sobre Aaronson-Ambainis; esto es otro orden de magnitud.
 - **El malestar también existe**: matemáticos le han expresado a la prensa incomodidad con compañías privadas hiperrentables concentrando esta capacidad. La discusión sobre quién se beneficia de estos resultados recién empieza.
 
-**Fuentes:** [The Guardian](https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai) · [Lean Community Blog](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) · [Nota de Alpöge (PDF)](https://alpo.ge/remark.pdf) · [The New York Times](https://www.nytimes.com/2026/11/20/science/anthropic-ai-math-riemann-hypothesis.html)
+### Update: 2026-12-28 — la verificación formal se volvió mainstream
+
+Un mes después, el caso Riemann ya se lee como el caso de prueba de una tendencia más grande: la verificación formal como red de seguridad para el código generado por IA. InfoQ lo resume bien en su análisis de fin de año:
+
+- **AWS** usa Lean para verificar formalmente Cedar (su lenguaje de políticas de autorización) y en diciembre lanzó **Project C2** y **Greenlight** para llevar verificación a nivel de compilador a la infraestructura cloud.
+- **Aeneas** aprovecha el sistema de tipos de Rust para verificar programas sin razonar sobre memoria; Max Tegmark reportó **Signal Shot** (verificación de Signal) al 80% de avance.
+- **Hugging Face** sumó soporte nativo de Lean en diciembre, y proyectos como **Tau Ceti** mezclan roadmaps humanos con contribuciones de IA chequeadas por el kernel de Lean sobre Mathlib.
+
+El detalle más lindo del release de Alpöge: en vez de publicar un manuscrito (que él mismo bromeó habría sido un "libro" de 250.000 páginas de relleno), liberó solo la formalización chequeable por máquina como un archivo de 14 partes, más una nota de cuatro páginas. La lección para equipos de ingeniería es directa: *compilar una prueba confirma validez lógica, no que la especificación refleje la intención real*. La revisión humana no desaparece; cambia de lugar.
+
+**Fuentes:** [The Guardian](https://www.theguardian.com/technology/2026/nov/21/anthropic-riemann-hypothesis-solved-claude-ai) · [Lean Community Blog](https://leanprover-community.github.io/blog/posts/riemann-hypothesis/) · [InfoQ](https://www.infoq.com/news/2026/12/lean-code-verification/) · [Nota de Alpöge (PDF)](https://alpo.ge/remark.pdf) · [The New York Times](https://www.nytimes.com/2026/11/20/science/anthropic-ai-math-riemann-hypothesis.html)
