@@ -76,3 +76,16 @@ Nota práctica para quien corra agentes en GKE: revisa qué labels de tus pods s
 - **Governance ampliada**: Agent Gateway para control de tráfico y políticas, Agent Registry para agentes y tools aprobados, **identidad basada en SPIFFE** para autenticación y auditoría, y observabilidad compatible con OpenTelemetry para llamadas a modelos e invocaciones de tools.
 - **El "pero"** (Harel Asaf, Elementor): el anuncio no trae cifras de boot, precio ni densidad para Agent Compute Engine — los números de performance pertenecen a Agent Substrate — y el preview sigue pautado "para los próximos meses", sin precios.
 - **Contexto competitivo**: AWS (Bedrock AgentCore) y Azure (Foundry Agent Service + Agent Sandbox para AKS) ya ofrecen equivalentes gestionados; el diferencial declarado de Google sigue siendo mantener **credenciales fuera del sandbox**, inyectadas por un gateway externo.
+
+### Update: 31 de diciembre, 2026 — Un millón de sandboxes concurrentes y env-rl
+
+Google cerró el año subiendo la apuesta con datos duros: **Agent Substrate lanzó 1 millón de sandboxes concurrentes en menos de 28 segundos** sobre un solo cluster GKE, sin fallas —1,9× más rápido que el benchmark público más cercano que citan, de 54 segundos—. La novedad incluye **env-rl**, un stack de rollouts construido sobre Agent Substrate (open source) pensado para aprendizaje por refuerzo y evaluación masiva de agentes.
+
+- **El cuello de botella que ataca**: en RL cada rollout necesita su propio entorno para escribir código, llamar tools y correr tests. Si esos entornos tardan en arrancar, las GPUs/TPUs quedan esperando. Kubernetes con un Pod por sandbox suma overhead de scheduling y estado por el control plane.
+- **La abstracción**: actores con estado por encima de la capa de Pods. K8s/GKE siguen manejando VMs, red, identidad y seguridad; Agent Substrate mete varios sandboxes aislados por kernel en cada nodo y streamea las imágenes por demanda.
+- **Los números del cluster**: 628 VMs sostuvieron **más de 1 millón de sandboxes activos** sobre 55 TB de imágenes únicas, con commits de estado durables y sin fallas; más de **5.000 arranques/reanudaciones por segundo** sostenidos durante cinco minutos.
+- **Imágenes por streaming**: con catálogos de tareas que van de cientos de MB a varios GB, los warm pools no escalan. El plugin de streaming (GKE Image Streaming + Nydus) trae solo los bloques que la tarea lee: **P95 de cold start bajo 1 segundo** y P99 de resume en 0,59 s en el mismo nodo.
+
+En lo práctico: la cifra de "1 millón de sandboxes" que en octubre figuraba como demanda de los labs top (y que el Dataplane V2 tenía que habilitar) ahora es un benchmark logrado y medido. Es la confirmación de que el límite de escala de los agentes ya no es el orquestador, sino qué tan rápido puedes despertar y dormir entornos con estado.
+
+**Fuentes:** [ITBrief Asia](https://itbrief.asia/story/google-expands-agent-substrate-for-million-sandbox-ai)
